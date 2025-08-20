@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "addrmatch"
+version = "0.1.0"
+description = "Turkish Address Matching / Resolution pipeline"
+authors = [{name="You"}]
+requires-python = ">=3.10"
+
+[project.scripts]
+addrmatch = "addrmatch.pipeline.main:app"
